@@ -1,0 +1,144 @@
+{
+  "frame": {
+    "0": {
+      "plane": {
+        "0": {
+          "crtc": 0,
+          "format": "AR24",
+          "resource": "defaultPattern",
+          "decType": "NONE",
+          "tileMode": "LINEAR",
+          "width": 3840,
+          "height": 2160,
+          "refresh": 60,
+          "crtcX": 0,
+          "crtcY": 0,
+          "crtcWidth": 3840,
+          "crtcHeight": 2160
+        },
+        "1": {
+          "crtc": 1,
+          "format": "AR24",
+          "resource": "hdr_vivid_3840x2160_PQ_2020.bmp",
+          "decType": "NONE",
+          "tileMode": "LINEAR",
+          "width": 3840,
+          "height": 2160,
+          "refresh": 60,
+          "crtcX": 0,
+          "crtcY": 0,
+          "crtcWidth": 3840,
+          "crtcHeight": 2160
+        }
+      },
+      "connector": {
+        "4": {
+          "crtc": 0,
+          "format": "AR30",
+          "tileMode": "LINEAR",
+          "width": 7680,
+          "height": 2160,
+          "refresh": 30,
+          "golden": {
+            "md5sum": "not_support",
+            "crc": "not_support"
+          }
+        },
+        "5": {
+          "crtc": 1,
+          "format": "AR30",
+          "tileMode": "LINEAR",
+          "width": 3840,
+          "height": 2160,
+          "refresh": 60,
+          "golden": {
+            "md5sum": "not_support",
+            "crc": "not_support"
+          }
+        }
+      },
+      "crtc": {
+        "0": {
+          "property": {
+            "SPLICE_MODE": {
+              "spliceExEnable": 1,
+              "spliceExDest": [0,0],
+              "spliceDestEnableMask":"ofifo0, ofifo1",
+              "spliceExSrcPanelWidth":[3840, 3840],
+              "spliceExSrcPanelHeight":[2160, 2160]
+            }
+          }
+        },
+        "1": {}
+      }
+    },
+    "1": {
+      "plane": {
+        "0": {
+          "crtc": 0,
+          "format": "AR24",
+          "resource": "defaultPattern",
+          "decType": "NONE",
+          "tileMode": "LINEAR",
+          "width": 3840,
+          "height": 2160,
+          "refresh": 60,
+          "crtcX": 0,
+          "crtcY": 0,
+          "crtcWidth": 3840,
+          "crtcHeight": 2160
+        },
+        "1": {
+          "crtc": 1,
+          "format": "AR24",
+          "resource": "hdr_vivid_3840x2160_PQ_2020.bmp",
+          "decType": "NONE",
+          "tileMode": "LINEAR",
+          "width": 3840,
+          "height": 2160,
+          "refresh": 60,
+          "crtcX": 0,
+          "crtcY": 0,
+          "crtcWidth": 3840,
+          "crtcHeight": 2160
+        }
+      },
+      "connector": {
+        "4": {
+          "crtc": 0,
+          "format": "AR30",
+          "tileMode": "LINEAR",
+          "width": 3840,
+          "height": 2160,
+          "refresh": 60,
+          "golden": {
+            "md5sum": "not_support",
+            "crc": "not_support"
+          }
+        },
+        "5": {
+          "crtc": 1,
+          "format": "AR30",
+          "tileMode": "LINEAR",
+          "width": 3840,
+          "height": 2160,
+          "refresh": 60,
+          "golden": {
+            "md5sum": "not_support",
+            "crc": "not_support"
+          }
+        }
+      },
+      "crtc": {
+        "0": {
+          "property": {
+            "SPLICE_MODE": {
+              "globalDisable": 1
+            }
+          }
+        },
+        "1": {}
+      }
+    }
+  }
+}
